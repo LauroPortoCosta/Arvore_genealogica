@@ -1,0 +1,92 @@
+object plataforma: Tplataforma
+  Left = 0
+  Top = 0
+  Caption = 'plataforma'
+  ClientHeight = 540
+  ClientWidth = 400
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object Lay_cabecalho: TLayout
+    Align = Top
+    Size.Width = 400.000000000000000000
+    Size.Height = 98.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object Rectangle1: TRectangle
+      Align = Client
+      Fill.Kind = Gradient
+      Fill.Gradient.Points = <
+        item
+          Color = claYellowgreen
+          Offset = 0.000000000000000000
+        end
+        item
+          Color = claWhite
+          Offset = 1.000000000000000000
+        end>
+      Size.Width = 400.000000000000000000
+      Size.Height = 98.000000000000000000
+      Size.PlatformDefault = False
+      Stroke.Kind = None
+      object Button1: TButton
+        Position.X = 48.000000000000000000
+        Position.Y = 37.000000000000000000
+        Size.Width = 97.000000000000000000
+        Size.Height = 33.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 0
+        Text = 'Roda'
+        OnClick = Button1Click
+      end
+      object Button2: TButton
+        Position.X = 168.000000000000000000
+        Position.Y = 37.000000000000000000
+        Size.Width = 80.000000000000000000
+        Size.Height = 33.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 1
+        Text = 'Button2'
+        OnClick = Button2Click
+      end
+      object Button3: TButton
+        Position.X = 288.000000000000000000
+        Position.Y = 37.000000000000000000
+        Size.Width = 80.000000000000000000
+        Size.Height = 33.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 2
+        Text = 'Button3'
+        OnClick = Button3Click
+      end
+    end
+  end
+  object Lay_central: TLayout
+    Align = Client
+    Size.Width = 400.000000000000000000
+    Size.Height = 400.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 1
+    object Memo1: TMemo
+      Touch.InteractiveGestures = [Pan, LongTap, DoubleTap]
+      DataDetectorTypes = []
+      Position.X = 24.000000000000000000
+      Position.Y = 16.000000000000000000
+      Size.Width = 368.000000000000000000
+      Size.Height = 376.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      Viewport.Width = 364.000000000000000000
+      Viewport.Height = 372.000000000000000000
+    end
+  end
+  object Lay_rodape: TLayout
+    Align = Bottom
+    Position.Y = 498.000000000000000000
+    Size.Width = 400.000000000000000000
+    Size.Height = 42.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 2
+  end
+end

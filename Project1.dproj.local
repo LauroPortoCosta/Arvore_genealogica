@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2022/09/09 19:34:00.000.645,=C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2022/09/09 19:35:21.000.235,=C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2022/09/09 19:36:40.000.025,C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit2.pas=C:\arvore_genealogica\Unit2.pas</Transaction>
+    <Transaction>2022/09/09 19:36:40.000.025,C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit2.dfm=C:\arvore_genealogica\Unit2.dfm</Transaction>
+    <Transaction>2022/09/09 19:36:47.000.182,C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\arvore_genealogica\Unit1.pas</Transaction>
+    <Transaction>2022/09/09 19:36:47.000.182,C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Unit1.fmx=C:\arvore_genealogica\Unit1.fmx</Transaction>
+    <Transaction>2022/09/09 19:36:49.000.744,C:\Users\USUARIO\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\arvore_genealogica\Project1.dproj</Transaction>
+    <Transaction>2022/09/09 19:48:38.000.840,C:\arvore_genealogica\Unit2.pas=C:\arvore_genealogica\arvore_dm.pas</Transaction>
+    <Transaction>2022/09/09 19:48:38.000.840,C:\arvore_genealogica\Unit2.dfm=C:\arvore_genealogica\arvore_dm.dfm</Transaction>
+    <Transaction>2022/09/09 19:49:31.000.939,C:\arvore_genealogica\Unit1.pas=C:\arvore_genealogica\arvore_inicial.pas</Transaction>
+    <Transaction>2022/09/09 19:49:31.000.939,C:\arvore_genealogica\Unit1.fmx=C:\arvore_genealogica\arvore_inicial.fmx</Transaction>
+    <Transaction>2022/09/09 19:52:02.000.775,=C:\arvore_genealogica\arvore_menu.pas</Transaction>
+    <Transaction>2022/09/09 19:52:47.000.139,=C:\arvore_genealogica\arvore_entrada.pas</Transaction>
+    <Transaction>2022/09/09 19:54:08.000.851,=C:\arvore_genealogica\Unit1.pas</Transaction>
+    <Transaction>2022/09/09 19:55:12.000.139,=C:\arvore_genealogica\arvore3_Unit1.pas</Transaction>
+    <Transaction>2022/09/09 19:56:04.000.411,=C:\arvore_genealogica\arvore2_Unit1.pas</Transaction>
+    <Transaction>2022/09/09 19:56:58.000.182,=C:\arvore_genealogica\arvore5_rel2.pas</Transaction>
+    <Transaction>2022/09/09 19:57:43.000.249,=C:\arvore_genealogica\arvore_filtro.pas</Transaction>
+    <Transaction>2022/09/09 19:58:39.000.208,=C:\arvore_genealogica\arvore5_Unit1.pas</Transaction>
+    <Transaction>2022/09/09 19:59:41.000.918,=C:\arvore_genealogica\arvore4_Unit1.pas</Transaction>
+    <Transaction>2022/09/09 20:00:25.000.550,=C:\arvore_genealogica\arvore_apresenta.pas</Transaction>
+    <Transaction>2022/09/09 20:16:40.058,C:\arvore_genealogica\arvore2_Unit1.pas=</Transaction>
+    <Transaction>2022/09/09 20:16:48.058,C:\arvore_genealogica\arvore5_rel2.pas=</Transaction>
+    <Transaction>2022/09/09 20:17:00.294,C:\arvore_genealogica\arvore5_Unit1.pas=</Transaction>
+    <Transaction>2022/09/09 20:17:00.294,C:\arvore_genealogica\arvore4_Unit1.pas=</Transaction>
+    <Transaction>2022/09/09 20:17:00.310,C:\arvore_genealogica\arvore3_Unit1.pas=</Transaction>
+    <Transaction>2022/09/09 20:17:15.108,C:\arvore_genealogica\arvore_apresenta.pas=</Transaction>
+    <Transaction>2022/09/09 20:17:31.657,C:\arvore_genealogica\arvore_filtro.pas=</Transaction>
+    <Transaction>2022/09/09 20:17:40.439,C:\arvore_genealogica\arvore_entrada.pas=</Transaction>
+    <Transaction>2022/09/09 20:21:44.215,=C:\arvore_genealogica\arvore_entrada.pas</Transaction>
+    <Transaction>2022/09/09 20:31:49.182,=C:\arvore_genealogica\arvore_apresenta.pas</Transaction>
+  </Transactions>
+	<BT_BuildType>AppStore</BT_BuildType>
+</BorlandProject>
